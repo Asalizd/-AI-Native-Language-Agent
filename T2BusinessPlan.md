@@ -1,3 +1,8 @@
+**Name:** Asal Izadi
+**Student ID:** 402720919
+**Telegram ID:** @iamasallll
+
+---
 # T2 - Business Plan: AI Native Language Agent
 
 ## 1. Executive Summary
