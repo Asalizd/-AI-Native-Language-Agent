@@ -1,3 +1,8 @@
+**Name:** Asal Izadi
+**Student ID:** 402720919
+**Telegram ID:** @iamasallll
+
+---
 # T3 - AI Prompt Engineering & Business Plan Improvement
 
 ## 1. The Prompt Used
