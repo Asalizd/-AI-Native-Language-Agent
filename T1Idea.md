@@ -1,3 +1,8 @@
+**Name:** Asal Izadi
+**Student ID:** 402720919
+**Telegram ID:** @iamasallll
+
+---
 # T1 - Strategic Idea
 
 ## Idea Title
